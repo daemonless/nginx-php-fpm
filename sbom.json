@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-27T10:05:45Z",
+  "generated": "2026-11-30T09:01:40Z",
   "image": "nginx-php-fpm",
   "tags": {
     "84-pkg": {
       "app_version": "8.4.28",
       "arch": "amd64",
-      "generated": "2026-11-27T10:05:05Z",
+      "generated": "2026-11-30T08:54:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -259,7 +259,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -274,6 +274,13 @@
             ],
             "name": "cyrus-sasl",
             "version": "2.1.28_6"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1294,6 +1301,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "Libpng"
             ],
             "name": "png",
@@ -1383,7 +1397,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 192,
+        "freebsd": 194,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1391,13 +1405,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 192
+        "total": 194
       }
     },
     "84-pkg-latest": {
       "app_version": "8.4.28",
       "arch": "amd64",
-      "generated": "2026-11-27T10:03:24Z",
+      "generated": "2026-11-30T08:54:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1651,7 +1665,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -1666,6 +1680,13 @@
             ],
             "name": "cyrus-sasl",
             "version": "2.1.28_6"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -2010,7 +2031,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7,3"
+            "version": "1.30.7_2,3"
           },
           {
             "licenses": [
@@ -2687,6 +2708,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "libpng-2.0"
             ],
             "name": "png",
@@ -2776,7 +2804,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 192,
+        "freebsd": 194,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2784,13 +2812,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 192
+        "total": 194
       }
     },
     "85-pkg": {
       "app_version": "8.5.13",
       "arch": "amd64",
-      "generated": "2026-11-27T10:02:51Z",
+      "generated": "2026-11-30T08:53:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -3044,7 +3072,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -3059,6 +3087,13 @@
             ],
             "name": "cyrus-sasl",
             "version": "2.1.28_6"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -4072,6 +4107,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "Libpng"
             ],
             "name": "png",
@@ -4161,7 +4203,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 191,
+        "freebsd": 193,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -4169,13 +4211,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 191
+        "total": 193
       }
     },
     "85-pkg-latest": {
       "app_version": "8.5.13",
       "arch": "amd64",
-      "generated": "2026-11-27T10:02:51Z",
+      "generated": "2026-11-30T09:00:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4429,7 +4471,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -4444,6 +4486,13 @@
             ],
             "name": "cyrus-sasl",
             "version": "2.1.28_6"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -4788,7 +4837,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7,3"
+            "version": "1.30.7_2,3"
           },
           {
             "licenses": [
@@ -5458,6 +5507,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "libpng-2.0"
             ],
             "name": "png",
@@ -5547,7 +5603,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 191,
+        "freebsd": 193,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -5555,13 +5611,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 191
+        "total": 193
       }
     },
     "86-pkg": {
       "app_version": "8.6.0.r3",
       "arch": "amd64",
-      "generated": "2026-11-25T13:36:14Z",
+      "generated": "2026-11-30T08:54:19Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5815,7 +5871,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -5830,6 +5886,13 @@
             ],
             "name": "cyrus-sasl",
             "version": "2.1.28_6"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -6592,6 +6655,13 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
+          },
+          {
+            "licenses": [
               "Libpng"
             ],
             "name": "png",
@@ -6602,7 +6672,7 @@
               "PostgreSQL"
             ],
             "name": "postgresql18-client",
-            "version": "18.6"
+            "version": "18.7"
           },
           {
             "licenses": [
@@ -6667,7 +6737,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 154,
+        "freebsd": 156,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -6675,13 +6745,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 154
+        "total": 156
       }
     },
     "86-pkg-latest": {
-      "app_version": "8.6.0.r7",
+      "app_version": "8.6.0",
       "arch": "amd64",
-      "generated": "2026-11-25T13:34:12Z",
+      "generated": "2026-11-30T08:57:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6935,7 +7005,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
@@ -6953,10 +7023,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
+          },
+          {
+            "licenses": [
               "MIT"
             ],
             "name": "expat",
-            "version": "2.10.0"
+            "version": "2.11.0"
           },
           {
             "licenses": [
@@ -6967,10 +7044,10 @@
           },
           {
             "licenses": [
-              "GPLv2"
+              "LGPL-2.0-only"
             ],
             "name": "freetds",
-            "version": "1.5.21,1"
+            "version": "1.5.22,1"
           },
           {
             "licenses": [
@@ -7066,7 +7143,7 @@
               "MIT"
             ],
             "name": "libffi",
-            "version": "3.8.0"
+            "version": "3.8.1"
           },
           {
             "licenses": [
@@ -7218,7 +7295,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7,3"
+            "version": "1.30.7_2,3"
           },
           {
             "licenses": [
@@ -7254,14 +7331,14 @@
               "BSD3CLAUSE"
             ],
             "name": "php86",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-bcmath",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
@@ -7275,14 +7352,14 @@
               "BSD3CLAUSE"
             ],
             "name": "php86-bz2",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-calendar",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
@@ -7296,175 +7373,175 @@
               "BSD3CLAUSE"
             ],
             "name": "php86-ctype",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-curl",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-dba",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-dom",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-exif",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-ffi",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-fileinfo",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-filter",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-ftp",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-gd",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-gettext",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-gmp",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-iconv",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-intl",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-ldap",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-mbstring",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-mysqli",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-odbc",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pcntl",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pdo",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pdo_dblib",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pdo_mysql",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pdo_odbc",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pdo_pgsql",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-pdo_sqlite",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
@@ -7555,154 +7632,154 @@
               "BSD3CLAUSE"
             ],
             "name": "php86-pgsql",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-phar",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-posix",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-session",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-shmop",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-simplexml",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-snmp",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-soap",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-sockets",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-sodium",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-sqlite3",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-sysvmsg",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-sysvsem",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-sysvshm",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-tidy",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-tokenizer",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-xml",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-xmlreader",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-xmlwriter",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-xsl",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-zip",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "php86-zlib",
-            "version": "8.6.0.r7"
+            "version": "8.6.0"
           },
           {
             "licenses": [
@@ -7710,6 +7787,13 @@
             ],
             "name": "pkg",
             "version": "2.9.3"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.2"
           },
           {
             "licenses": [
@@ -7788,7 +7872,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 154,
+        "freebsd": 156,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -7796,7 +7880,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 154
+        "total": 156
       }
     }
   }
