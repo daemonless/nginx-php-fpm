@@ -37,7 +37,8 @@ LABEL org.opencontainers.image.title="Nginx + PHP-FPM" \
 
 # The extension packages install their ini files enabled; they are parked in
 # php-available so cont-init can enable just the set in PHP_EXTENSIONS.
-RUN pkg update && \
+RUN pkg-slim enable && \
+    pkg update && \
     EXT=""; SKIP=""; for e in ${PHP_EXTENSIONS} ${PHP_EXTENSIONS_EXTRA}; do \
         if pkg rquery '%n' "${PKG_NAME}-${e}" >/dev/null 2>&1; then EXT="${EXT} ${PKG_NAME}-${e}"; else SKIP="${SKIP} ${e}"; fi; \
     done; \
@@ -51,9 +52,7 @@ RUN pkg update && \
     cp /usr/local/etc/php.ini-production /usr/local/etc/php.ini && \
     sed -i '' -e 's|^;*error_log = .*|error_log = /dev/stderr|' /usr/local/etc/php-fpm.conf && \
     pkg clean -ay && \
-    rm -rf /var/cache/pkg/* /var/db/pkg/repos/* && \
-    find /usr/local -name '*.a' -delete && \
-    rm -rf /usr/local/share/doc /usr/local/share/man /usr/local/include
+    rm -rf /var/cache/pkg/* /var/db/pkg/repos/*
 
 # Copy root filesystem
 COPY root/ /
