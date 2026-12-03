@@ -18,17 +18,53 @@ Nginx with PHP-FPM, composer and the PHP extensions from ports, for running your
 | **Source** | [https://github.com/php/php-src](https://github.com/php/php-src) |
 | **Website** | [https://www.php.net/](https://www.php.net/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `85` / `85-pkg` / `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `85-pkg-latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `86` / `86-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `86-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-| `84` / `84-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `84-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+## Your site
+
+Put your PHP code in `/config/www`. On first start, when that directory is
+empty, a welcome page is placed there showing the PHP version and the loaded
+extensions. `/config/nginx/site-confs/default.conf` serves it; add more files
+there for more sites. `/config/nginx/nginx.conf` and `/config/php/www.conf`
+hold the nginx main config and the php-fpm pool. All of these are copied in
+on first run and never overwritten afterwards.
+
+## PHP settings
+
+`/config/php/php-local.ini` is loaded after `php.ini` and holds the memory,
+upload and opcache settings. Edit it and restart the container.
+
+## Extensions
+
+The image ships every PHP extension in the FreeBSD ports tree except imagick,
+smbclient and enchant, whose dependencies would quadruple the image. By default
+these are enabled:
+
+`apcu bcmath bz2 ctype curl dom exif fileinfo filter gd iconv intl mbstring
+mysqli opcache pdo pdo_mysql pdo_pgsql pdo_sqlite pgsql phar posix session
+simplexml tokenizer xml xmlreader xmlwriter zip zlib`
+
+Set `PHP_EXTENSIONS` to replace that list, or `PHP_EXTENSIONS_EXTRA` to add to
+it, for example `PHP_EXTENSIONS_EXTRA=redis soap ldap`. Extensions not in the
+image are reported in the container log at start. json and openssl are built
+into PHP and always available.
+
+## Composer
+
+Composer is installed. Run it as the `bsd` user so the files it writes stay
+owned by your PUID:
+
+```
+podman exec -u bsd nginx-php-fpm composer install -d /config/www
+```
+
+## PHP versions
+
+Tags `86`, `85` and `84` pick the PHP version; `latest` is PHP 8.5. Each
+has a `-pkg-latest` variant built from the FreeBSD latest package branch.
+Newer PHP versions ship fewer extensions until the pecl ports catch up; the
+welcome page lists what is loaded.
 
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -115,6 +151,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **Nginx + PHP-FPM** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install nginx-php-fpm
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -162,51 +206,15 @@ Open `http://<server>:80` from another machine (the server's own browser can't u
 |------|----------|-------------|
 | `80` | TCP | Web |
 
-## Your site
-
-Put your PHP code in `/config/www`. On first start, when that directory is
-empty, a welcome page is placed there showing the PHP version and the loaded
-extensions. `/config/nginx/site-confs/default.conf` serves it; add more files
-there for more sites. `/config/nginx/nginx.conf` and `/config/php/www.conf`
-hold the nginx main config and the php-fpm pool. All of these are copied in
-on first run and never overwritten afterwards.
-
-## PHP settings
-
-`/config/php/php-local.ini` is loaded after `php.ini` and holds the memory,
-upload and opcache settings. Edit it and restart the container.
-
-## Extensions
-
-The image ships every PHP extension in the FreeBSD ports tree except imagick,
-smbclient and enchant, whose dependencies would quadruple the image. By default
-these are enabled:
-
-`apcu bcmath bz2 ctype curl dom exif fileinfo filter gd iconv intl mbstring
-mysqli opcache pdo pdo_mysql pdo_pgsql pdo_sqlite pgsql phar posix session
-simplexml tokenizer xml xmlreader xmlwriter zip zlib`
-
-Set `PHP_EXTENSIONS` to replace that list, or `PHP_EXTENSIONS_EXTRA` to add to
-it, for example `PHP_EXTENSIONS_EXTRA=redis soap ldap`. Extensions not in the
-image are reported in the container log at start. json and openssl are built
-into PHP and always available.
-
-## Composer
-
-Composer is installed. Run it as the `bsd` user so the files it writes stay
-owned by your PUID:
-
-```
-podman exec -u bsd nginx-php-fpm composer install -d /config/www
-```
-
-## PHP versions
-
-Tags `86`, `85` and `84` pick the PHP version; `latest` is PHP 8.5. Each
-has a `-pkg-latest` variant built from the FreeBSD latest package branch.
-Newer PHP versions ship fewer extensions until the pecl ports catch up; the
-welcome page lists what is loaded.
-
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `85` / `85-pkg` / `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `85-pkg-latest` / `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `86` / `86-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `86-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
+| `84` / `84-pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `84-pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
