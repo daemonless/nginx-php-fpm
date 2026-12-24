@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-21T09:16:37Z",
+  "generated": "2026-12-24T13:38:32Z",
   "image": "nginx-php-fpm",
   "tags": {
-    "84-pkg": {
+    "84-pkg-amd64": {
       "app_version": "8.4.29",
       "arch": "amd64",
-      "generated": "2026-12-19T18:05:10Z",
+      "generated": "2026-12-24T13:36:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1408,10 +1408,10 @@
         "total": 194
       }
     },
-    "84-pkg-latest": {
+    "84-pkg-latest-amd64": {
       "app_version": "8.4.29",
       "arch": "amd64",
-      "generated": "2026-12-21T09:14:47Z",
+      "generated": "2026-12-24T13:36:30Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2410,7 +2410,7 @@
               "PHP301"
             ],
             "name": "php84-pecl-mailparse",
-            "version": "3.2.0"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -2592,7 +2592,7 @@
               "APACHE20"
             ],
             "name": "php84-swoole",
-            "version": "6.3.1"
+            "version": "6.3.2"
           },
           {
             "licenses": [
@@ -2801,10 +2801,10 @@
         "total": 192
       }
     },
-    "85-pkg": {
+    "85-pkg-amd64": {
       "app_version": "8.5.14",
       "arch": "amd64",
-      "generated": "2026-12-19T18:05:13Z",
+      "generated": "2026-12-24T13:37:41Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -4200,10 +4200,10 @@
         "total": 193
       }
     },
-    "85-pkg-latest": {
+    "85-pkg-latest-amd64": {
       "app_version": "8.5.14",
       "arch": "amd64",
-      "generated": "2026-12-21T09:14:09Z",
+      "generated": "2026-12-24T13:36:26Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -5195,7 +5195,7 @@
               "PHP301"
             ],
             "name": "php85-pecl-mailparse",
-            "version": "3.2.0"
+            "version": "3.2.2"
           },
           {
             "licenses": [
@@ -5377,7 +5377,7 @@
               "APACHE20"
             ],
             "name": "php85-swoole",
-            "version": "6.3.1"
+            "version": "6.3.2"
           },
           {
             "licenses": [
@@ -5586,10 +5586,10 @@
         "total": 191
       }
     },
-    "86-pkg": {
+    "86-pkg-amd64": {
       "app_version": "8.6.0.r3_1",
       "arch": "amd64",
-      "generated": "2026-12-19T18:04:52Z",
+      "generated": "2026-12-24T13:36:17Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -6720,10 +6720,10 @@
         "total": 156
       }
     },
-    "86-pkg-latest": {
+    "86-pkg-latest-amd64": {
       "app_version": "8.6.1",
       "arch": "amd64",
-      "generated": "2026-12-21T09:15:45Z",
+      "generated": "2026-12-24T13:36:27Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -7548,7 +7548,7 @@
               "PHP301"
             ],
             "name": "php86-pecl-mailparse",
-            "version": "3.2.0"
+            "version": "3.2.2"
           },
           {
             "licenses": [
